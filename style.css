@@ -1,4 +1,463 @@
-p{
+*{
+    margin: 0px;
+    padding: 0px;
+}
+@font-face {
+    font-family: "futurak";
+    src: url(./font/futurak.ttf);
+}
+@font-face {
+    font-family: "Apercu";
+    src: url("./font/Apercu\ regular.otf");
+}
+:root{
+    --center-textalign: center; 
+    --main-color: red;
+    --main-font: futurak;
+}
+ /* Header Work Start */
+header{
+    background-color: black;
+    display: flex;
+    border: 1px solid black;
+    justify-content: space-around;
+    align-items: center;
+    height: 10%;
+    width: 100%;
+
+}
+#logoo{
+    width: 150px;
+}
+img{
+    width: 150%;
+}
+ul{
+    text-decoration: none;
+    color: white;
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+button{
+    height: 60px;
+    border-radius: 35px;
+    width: 200px;
+    border: 1px solid white;
     background-color: black;
     color: white;
+    font-size: 20px;
+}
+.red{
+    border: white;
+    background-color: red;
+    color: white;
+}
+i{
+    /* border: 1px solid white; */
+    background-color: white;
+    border-radius: 35px;
+    padding: 3px 3px 3px 3px;
+}
+ /* Header Work END */
+ /* Banner */
+ #islamabad{
+    width: 100%;
+    /* height: 55px; */
+ }
+ #islamabad img{
+      width: 100%;
+    /* height: 600px; */
+ }
+ /* BannerENd */
+ /* part3rd Work */
+
+#main{
+     width: 100%px;
+    /* height: 55px; */
+    background-color: black;
+    padding-bottom: 250px;
+    padding-left: 70px;
+    padding-right: 70px;
+}
+#content{
+justify-content: center;
+text-align: center;
+/* margin-top: 40px; */
+padding-top: 100px;
+color: white;
+}
+h2{
+    text-align: center;
+    font-size: 40px;
+    font-family: Apercu;
+    font-weight: 400;
+    line-height: 50px;
+}
+span{
+    font-family: futurak ;
+    font-weight: 400;
+    font-size: 52px;
+}
+p{
+    font-size: 18px;
+    padding-top: 15px;
+}
+/* pictures */
+#images{
+    display: flex;
+    justify-content: space-evenly;
+    /* margin-top: 20px; */
+    padding-top: 50px;
+}
+.second{
+    display: flex;
+    background-color: white;
+    border-radius: 3px;
+}
+#morebutn{
+justify-content: space-evenly;
+padding-top: 10px;
+display: flex;
+margin-top: 20px;
+}
+.class{
+    color: white;
+    width: 200px;
+    height: 60px;
+}
+ /* part04 startnow */
+ #Franchises{
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(15, 15, 15);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    background-image: url(./images/S\ image.webp);
+    background-repeat: no-repeat;
+    background-position: right top;
+    padding-bottom: 60px;
+    padding-left: 30px;
+    padding-right: 30px;
+ }
+#heading{
+    text-align: var(--center-textalign);
+}
+ #isl{
+    display: flex;
+    gap: 300px;
+    padding-top: 80px;
+ }
+ #leftside{
+display: flex;
+flex-direction: column;
+gap: 30px;
+ }
+ #leftside h2 span{
+    font-size: 35px;
+ }
+ #rightside h2 span{
+    font-size: 35px;
+ }
+ h3{
+    letter-spacing: 10px;
+    color: red;
+ }
+ #icn{
+     background-color: transparent;
+    border-radius: none;
+    
+ }
+ #remove{
+    background-color: transparent;
+    border: 1px solid gray;
+ }
+ #rightside{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+ }
+ #rightside img{
+    width: 100%;
+    height: 110%;
+    border-radius: 5px;
+    /* display: flex;
+    flex-direction: column;
+    gap: 30px; */
+ }
+ #leftside img{
+    width: 120%;
+    height: 110%;
+    border-radius: 5px;
+ }
+ /* nextpart 05 */
+
+section{
+width: 100%;
+padding-left: 50px;
+padding-right: 70px;
+background-color: black;
+background-image: url(./images/pic\ 04.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: 85%;
+color: white;
+}
+#seticn{
+    transform: rotate(320deg);
+}
+
+#mid{
+    text-align: var(--center-textalign);
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+main img{
+ width: 80%;
+}
+main{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    gap: 35px;
+}
+main div{
+    width: 30%;
+}
+main h2 span{
+    font-size: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* secondrow code */
+/* pasting */
+#cont{
+    background-color: black;
+    width: 100%;
+}
+/* forthstepcode */
+#forthrow{
+    /* justify-content: center; */
+    background-color: black;
+    /* border: 1px solid red; */
+    display: flex;
+    padding-left: 595px;
+    padding-top: 40px;
+}
+.oneimg{
+      /* background-color: white; */
+    border-radius: 3px;
+    width: 29%;
+    justify-content: center;
+}
+#burewala{
+display: flex;
+justify-content: center;
+background-color: black;
+color: white;
+padding-bottom: 150px;
+}
+.lastbrnch{
+ width: 30%;
+ height: 250px;
+ text-align: var(--center-textalign);
+}
+/* nextpart pasting */
+ .green{
+    background-color: green;
+    border: 1px solid white;
+ }
+ /* WRAPPER */
+.village-wrapper {
+    background: #0f0f0f; /* same background as screenshot */
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+/* TOP HEADING */
+.top-heading h1 {
+    font-size: 55px;
+    margin: 0;
+    font-weight: 700;
+}
+
+.top-heading h2 {
+    font-size: 40px;
+    margin-top: 10px;
+    font-weight: 400;
+}
+
+/* FLEX SECTION */
+.village-content {
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+#top-bottm{
+    margin-top: 40px;
+}
+
+/* LEFT IMAGE */
+.left img {
+    width: 800px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* RIGHT SIDE TEXT */
+.right {
+    text-align: left;
+    max-width: 450px;
+}
+
+.city {
+    letter-spacing: 5px;
+    color: #ff4040;
+}
+
+
+.address,
+.phone {
+    font-size: 16px;
+    line-height: 26px;
+}
+
+/* BUTTON */
+.btn {
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #0abf4f;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+/* nextpart */
+#imp{
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+    background-color: black;
+    color: white;
+}
+#center{
+    text-align: var(--center-textalign);
+}
+#center h1{
+    font-size: 55px;
+}
+.wall{
+    width: 40%;
+    height: 300px;
+    text-align: var(--center-textalign);
+      background-color: white;
+    color: black;
+    padding-left: 40px;
+    padding-right:35px ;
+}
+#three{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 25px;
+}
+.wall img{
+    width: 10%;
+   padding-top: 30px;
+    padding-left: 40px;
+}
+.set-size{
+    font-size: 25px;
+}
+#mall{
+     display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 25px;
+}
+/* nextpart */
+#foot{
+    /* border: 1px solid pink; */
+    display: flex;
+    background-color: rgb(15, 15, 15);
+    /* margin-top: 60px; */
+    color: white;
+    background-image: url(./images/S\ image.webp);
+    background-repeat: no-repeat;
+    background-position: bottom left;
+}
+/* #backimg{
+    width: 100%;
+    height: 80px;
+} */
+.inner-work{
+    /* border: 1px solid red; */
+    padding-left: 20px;
+    padding-right: 20px;
+    width: 80%;
+    padding-top: 45px;
+    text-align: var(--center-textalign);
+}
+
+.inner-work img{
+    width: 90%;
+    height: 100px;
+    margin-top: 20px;
+}
+.inner-work a{
+    text-decoration: none;
+    color: white;
+    padding-left: 150px;
+    padding-right: 90px;
+    margin-top: 10px;
+}
+#site-links a{
+    display: inline-block;
+    margin-bottom: 9px;
+}
+.inner-work h2{
+    font-size: 25px;
+}
+#last{
+    /* border: 1px solid green; */
+    background-color: black;
+    color: white;
+    display: flex;
+    gap: 700px;
+}
+.final{
+    /* border: 1px solid pink; */
+    width: 30%;
+    padding-top: 10px;
+    height: 30px;
+    padding-left: 40px;
 }
