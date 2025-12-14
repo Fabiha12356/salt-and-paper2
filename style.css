@@ -1,6 +1,7 @@
 *{
     margin: 0px;
     padding: 0px;
+    box-sizing: border-box;
 }
 @font-face {
     font-family: "futurak";
@@ -216,6 +217,13 @@ color: white;
 }
 main img{
  width: 80%;
+}
+main div{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
 }
 main{
     display: flex;
